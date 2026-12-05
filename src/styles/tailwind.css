@@ -12,3 +12,40 @@
   --font-sans: 'Poppins', sans-serif;
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
+
+/* Landing (/sobre): paleta e utilitários vindos do repo Marsupi_LadingPage. */
+@theme {
+  --color-creme: #f7f7f1;
+  --color-nevoa: #e9efe6;
+  --color-linha: #dce0d8;
+  --color-musgo-claro: #a9c7b4;
+  --color-musgo: #6e9b85;
+  --color-floresta: #356b5b;
+  --color-floresta-texto: #49796b;
+  --color-noite: #263d35;
+  --color-texto: #43574f;
+  --color-texto-suave: #5f6d66;
+  --color-sol: #e3b477;
+  --color-terra: #8a5a2b;
+}
+
+/* Hover discreto e previsível: cor e borda mudam, nada cresce nem brilha. */
+@utility link {
+  @apply text-[14px] text-texto underline decoration-transparent decoration-1 underline-offset-[6px] transition-[color,text-decoration-color] duration-200 hover:text-noite hover:decoration-current;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center rounded-[10px] transition-[background-color,border-color,color,transform] duration-200 active:translate-y-px;
+}
+
+@utility btn-primario {
+  @apply btn bg-floresta font-medium text-white hover:bg-noite;
+}
+
+@utility btn-secundario {
+  @apply btn border border-musgo-claro bg-white/40 text-noite hover:border-floresta hover:bg-white;
+}
+
+@utility btn-claro {
+  @apply btn bg-creme text-noite hover:bg-white;
+}

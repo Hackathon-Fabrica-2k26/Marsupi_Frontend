@@ -50,6 +50,7 @@ declare module 'vue' {
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
     SairContaDialog: typeof import('./components/perfil/SairContaDialog.vue')['default']
+    TelasProduto: typeof import('./components/landing/TelasProduto.vue')['default']
     TermoConsentimentoDialog: typeof import('./components/TermoConsentimentoDialog.vue')['default']
     TurmaCard: typeof import('./components/TurmaCard.vue')['default']
     TurmaIcone: typeof import('./components/TurmaIcone.vue')['default']

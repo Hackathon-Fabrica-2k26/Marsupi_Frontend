@@ -14,6 +14,11 @@ globalRouter.router = router
 router.beforeEach(to => {
   const auth = useAuthStore()
 
+  // Visitante sem login cai na landing; o professor logado vê o início.
+  if (to.path === '/' && !auth.isLogged) {
+    return '/sobre'
+  }
+
   // Login é uma página pública.
   if (to.path === '/login') {
     if (auth.isLogged) {

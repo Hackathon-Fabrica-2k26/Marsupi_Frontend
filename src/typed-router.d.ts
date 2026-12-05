@@ -121,6 +121,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/sobre': RouteRecordInfo<
+      '/sobre',
+      '/sobre',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/turmas/': RouteRecordInfo<
       '/turmas/',
       '/turmas',
@@ -237,6 +244,12 @@ declare module 'vue-router/auto-routes' {
     'src/pages/sair-site.vue': {
       routes:
         | '/sair-site'
+      views:
+        | never
+    }
+    'src/pages/sobre.vue': {
+      routes:
+        | '/sobre'
       views:
         | never
     }
