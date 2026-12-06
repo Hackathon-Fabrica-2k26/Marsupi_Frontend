@@ -1,0 +1,116 @@
+/* Estilos da landing (/sobre). O app não usa o preflight do Tailwind,
+   então o pedaço dele que a landing precisa vale só dentro de .landing. */
+@layer base {
+  .landing *,
+  .landing ::before,
+  .landing ::after {
+    box-sizing: border-box;
+    border: 0 solid;
+    margin: 0;
+    padding: 0;
+  }
+
+  .landing :where(h1, h2, h3, h4, p, figure, blockquote, dl, dd) {
+    margin: 0;
+  }
+
+  .landing :where(h1, h2, h3, h4) {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+
+  .landing :where(ul, ol) {
+    list-style: none;
+  }
+
+  .landing :where(img, svg, video) {
+    display: block;
+    max-width: 100%;
+  }
+
+  .landing img {
+    height: auto;
+  }
+
+  .landing a {
+    color: inherit;
+    text-decoration: inherit;
+  }
+
+  .landing button {
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .landing {
+    font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+    color: var(--color-noite);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .landing :where(a, button):focus-visible {
+    outline: 2px solid var(--color-floresta);
+    outline-offset: 3px;
+  }
+
+  .landing #privacidade :where(a, button):focus-visible,
+  .landing .bg-floresta :where(a, button):focus-visible {
+    outline-color: var(--color-creme);
+  }
+}
+
+/* Rolagem suave e âncoras abaixo da navbar fixa (76px), só enquanto a landing está na tela. */
+html:has(.landing) {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.landing) {
+    scroll-behavior: auto;
+  }
+}
+
+/* Animações: curtas, uma vez só, sem bounce. */
+.landing {
+  --ease-saida: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 700ms var(--ease-saida),
+    transform 700ms var(--ease-saida);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Barras do gráfico crescem da esquerda quando o card aparece */
+.barra {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 900ms var(--ease-saida);
+  transition-delay: calc(var(--reveal-delay, 0ms) + 250ms + var(--barra-delay, 0ms));
+}
+
+.is-visible .barra {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  .barra {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
