@@ -13,7 +13,7 @@
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Landing (/sobre): paleta e utilitários vindos do repo Marsupi_LadingPage. */
+/* Landing (/): paleta e utilitários vindos do repo Marsupi_LadingPage. */
 @theme {
   --color-creme: #f7f7f1;
   --color-nevoa: #e9efe6;
