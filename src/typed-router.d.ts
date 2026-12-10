@@ -79,6 +79,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/inicio': RouteRecordInfo<
+      '/inicio',
+      '/inicio',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/login': RouteRecordInfo<
       '/login',
       '/login',
@@ -117,13 +124,6 @@ declare module 'vue-router/auto-routes' {
     '/sair-site': RouteRecordInfo<
       '/sair-site',
       '/sair-site',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/sobre': RouteRecordInfo<
-      '/sobre',
-      '/sobre',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -211,6 +211,12 @@ declare module 'vue-router/auto-routes' {
       views:
         | never
     }
+    'src/pages/inicio.vue': {
+      routes:
+        | '/inicio'
+      views:
+        | never
+    }
     'src/pages/login.vue': {
       routes:
         | '/login'
@@ -244,12 +250,6 @@ declare module 'vue-router/auto-routes' {
     'src/pages/sair-site.vue': {
       routes:
         | '/sair-site'
-      views:
-        | never
-    }
-    'src/pages/sobre.vue': {
-      routes:
-        | '/sobre'
       views:
         | never
     }

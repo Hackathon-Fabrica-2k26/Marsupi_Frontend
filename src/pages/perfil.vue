@@ -1,7 +1,7 @@
 <template>
   <div class="relative left-1/2 w-screen -translate-x-1/2 px-3 pb-10 sm:px-8 lg:px-28">
     <nav aria-label="Você está em" class="mb-4 flex items-center gap-1.5 text-xs text-text/80">
-      <router-link class="text-text/80 no-underline hover:text-primary hover:underline" to="/">Início</router-link>
+      <router-link class="text-text/80 no-underline hover:text-primary hover:underline" to="/inicio">Início</router-link>
       <span aria-hidden="true">/</span>
       <span aria-current="page" class="font-semibold text-text">Perfil</span>
     </nav>

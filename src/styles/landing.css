@@ -1,4 +1,4 @@
-/* Estilos da landing (/sobre). O app não usa o preflight do Tailwind,
+/* Estilos da landing (/). O app não usa o preflight do Tailwind,
    então o pedaço dele que a landing precisa vale só dentro de .landing. */
 @layer base {
   .landing *,
