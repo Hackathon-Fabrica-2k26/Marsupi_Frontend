@@ -216,7 +216,7 @@
             ? { redirect: String(route.query.redirect) }
             : {},
         })
-        : router.push(String(route.query.redirect || '/')))
+        : router.push(String(route.query.redirect || '/inicio')))
     } catch (error: unknown) {
       for (const animation of loginContent.value?.getAnimations() ?? []) {
         animation.cancel()

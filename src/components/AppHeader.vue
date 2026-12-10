@@ -36,7 +36,7 @@
       <router-link
         aria-label="Marsupi - ir para o início"
         class="grid h-11 w-9 shrink-0 place-items-center rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:h-[52px] sm:w-11"
-        to="/"
+        to="/inicio"
       >
         <!-- Máscara: o símbolo é preto no arquivo original; aqui ganha o verde primary. -->
         <span

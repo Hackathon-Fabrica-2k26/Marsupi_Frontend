@@ -132,7 +132,7 @@
       await wait(1100)
       const redirect = typeof route.query.redirect === 'string' && route.query.redirect.startsWith('/')
         ? route.query.redirect
-        : '/'
+        : '/inicio'
       await router.push(redirect)
     } catch (error_) {
       // O código errado fica vermelho e treme; depois limpa e devolve o foco para tentar de novo.

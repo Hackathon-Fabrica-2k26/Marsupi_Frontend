@@ -21,7 +21,7 @@
   const auth = useAuthStore()
 
   const logado = computed(() => auth.isLogged)
-  const destino = computed(() => (logado.value ? '/' : '/login'))
+  const destino = computed(() => (logado.value ? '/inicio' : '/login'))
   const rotuloBotao = computed(() => (logado.value ? 'Voltar ao início' : 'Voltar ao login'))
 
   // Há histórico do próprio app para voltar? (state.back vem do vue-router)
